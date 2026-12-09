@@ -123,11 +123,3 @@ The `terraform/` and `.github/workflows/` folders will appear as the rebuild pro
 - [ ] Architecture diagram, screenshots and a "Known limitations" section
 - [ ] Cost estimate and a teardown guide
 
----
-
-## Problems I ran into
-
-<!-- TODO: add real problems and fixes as you hit them. Two or three honest entries are better than a long list. -->
-
-- _Problem:_ …  
-  _Fix:_ …
